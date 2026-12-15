@@ -23,7 +23,7 @@
 <a href="https://www.linkedin.com/in/lucas-nardi-475405449/">
   <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
-<a href="mailto:SEU-EMAIL">
+<a href="mailto:lucasnardi2028@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 <a href="https://github.com/lucasnardisec">
