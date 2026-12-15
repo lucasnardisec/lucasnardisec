@@ -46,7 +46,9 @@ Gosto de entender como redes, protocolos e sistemas funcionam por baixo dos pano
 
 | Área | Tecnologias |
 |---|---|
-| **Linguagens** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) |
+| **Linguagens** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) |
+| **Front-end** | ![React](https://img.shields.io/badge/-React.js-20232A?style=flat&logo=react&logoColor=61DAFB) |
+| **Back-end** | ![Django](https://img.shields.io/badge/-Django-092E20?style=flat&logo=django&logoColor=white) |
 | **Cibersegurança e Redes** | ![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat&logo=kalilinux&logoColor=white) ![TCP/IP](https://img.shields.io/badge/-TCP%2FIP-00364D?style=flat) ![HTTP/HTTPS](https://img.shields.io/badge/-HTTP%2FHTTPS-1565C0?style=flat) ![DNS](https://img.shields.io/badge/-DNS-6A1B9A?style=flat) ![ARP](https://img.shields.io/badge/-ARP-C62828?style=flat) ![DHCP](https://img.shields.io/badge/-DHCP-E65100?style=flat) |
 | **Sistemas e Automação** | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Ubuntu WSL](https://img.shields.io/badge/-Ubuntu%20(WSL)-E95420?style=flat&logo=ubuntu&logoColor=white) ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=flat&logo=windows&logoColor=white) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) |
 | **Ferramentas e Práticas** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white) |
