@@ -36,8 +36,6 @@
 
 ## 👋 Sobre mim
 
-<img align="right" src="spiderman_gif.jpeg" alt="Homem-Aranha" width="260">
-
 Estudante de **Cibersegurança**, com forte interesse em **segurança ofensiva (pentest)**, redes e automação com Python.
 
 Gosto de entender como redes, protocolos e sistemas funcionam por baixo dos panos para encontrar falhas de forma ética e ajudar a corrigi-las. Estou construindo minha base em **redes**, **segurança web** e **pentest**, automatizo tarefas e crio ferramentas com **Python** e aprendo rápido colocando a mão na massa. Busco minha **primeira oportunidade** na área para unir **estudo** e **prática** em projetos reais.
