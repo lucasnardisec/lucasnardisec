@@ -1,0 +1,19 @@
+<svg width="1000" height="260" viewBox="0 0 1000 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050b1a"/>
+      <stop offset="0.5" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="260" rx="14" fill="url(#bg)"/>
+  <path d="M0 205 Q250 165 500 200 T1000 185 L1000 246 Q1000 260 986 260 L14 260 Q0 260 0 246 Z" fill="#050b1a" opacity="0.55"/>
+  <text x="500" y="100" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Lucas</text>
+  <text x="500" y="142" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="#e2e8f0">Cibersegurança · Pentest · Python</text>
+  <rect x="210" y="168" width="580" height="42" rx="8" fill="#050b1a" fill-opacity="0.8" stroke="#ffffff" stroke-opacity="0.25"/>
+  <text x="240" y="196" textLength="156" lengthAdjust="spacing" font-family="Consolas, 'Courier New', monospace" font-size="20" font-weight="700" fill="#7ee0a4">lucas@kali:~$</text>
+  <text x="412" y="196" textLength="324" lengthAdjust="spacing" font-family="Consolas, 'Courier New', monospace" font-size="20" font-weight="700" fill="#ffffff">Estudante de Cibersegurança</text>
+  <rect x="744" y="177" width="10" height="22" fill="#ffffff">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/>
+  </rect>
+</svg>
