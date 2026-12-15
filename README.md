@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Lucas - Cibersegurança, Pentest e Python" width="100%">
+<img src="banner-kali.svg" alt="Lucas - Cibersegurança, Pentest e Python" width="100%">
 
 <br><br>
 
