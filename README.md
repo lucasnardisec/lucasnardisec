@@ -57,9 +57,9 @@ Gosto de entender como redes, protocolos e sistemas funcionam por baixo dos pano
 
 | 🌐 Redes | 🕷️ Pentest | ☁️ Avançado |
 |---|---|---|
-| Modelo OSI e TCP/IP | Pentest web | Active Directory |
-| IP (v4/v6), TCP vs UDP | OWASP Top 10 | Segurança em nuvem (AWS, Azure, GCP) |
-| DNS, ARP, DHCP e seus ataques | APIs REST e GraphQL | Mobile (Android/iOS) |
+| Funcionamento de switches, roteadores e firewalls. | Pentest web | Active Directory |
+| Compreendendo VLANs e segmentação de rede. | OWASP Top 10 | Segurança em nuvem (AWS, Azure, GCP) |
+| Analisar configurações de firewalls e identificar falhas. | APIs REST e GraphQL | Mobile (Android/iOS) |
 | HTTP/HTTPS e vulnerabilidades | Enumeração e reconhecimento | Segurança de IA generativa e LLMs |
 
 ## 🚀 Projetos
