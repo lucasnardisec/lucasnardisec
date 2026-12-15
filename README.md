@@ -66,7 +66,7 @@ Gosto de entender como redes, protocolos e sistemas funcionam por baixo dos pano
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| 🔍 [**Varredura de IPs**] | Ping sweep e scan de portas automatizado para descobrir hosts ativos em uma rede | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 🔍 **Varredura de IPs** | Ping sweep e scan de portas automatizado para descobrir hosts ativos em uma rede | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) |
 
 ## 📊 Estatísticas
 
